@@ -15,7 +15,7 @@ function start() {
   if (isEmbed()) { ns.ready = true; return; } // the scene iframe on sub-pages: no chrome, no motion
   run('motion', () => initMotion({ reduced }));
   run('shift clock', () => mountShiftClock(ensureTicker()));
-  const path = location.pathname.replace(/^\/nightshift(?=\/|$)/, '').replace(/\.html$/, '').replace(/\/$/, '') || '/';
+  const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
   if (path === '/coins') run('coin check', () => {
     const page = document.querySelector('main .page') || document.querySelector('main');
     mountCoinCheck(page, { before: page.querySelector('section') });

@@ -17,7 +17,7 @@ function showPoster(hero, floor) {
   const img = document.createElement('img');
   img.id = 'ns-poster'; img.alt = 'The NIGHTSHIFT crew at work on the night shift';
   img.decoding = 'async';
-  const src = () => `/nightshift/assets/ns/poster-${getTheme()}.jpg`;
+  const src = () => `/assets/ns/poster-${getTheme()}.jpg`;
   img.src = src();
   floor.after(img);
   onTheme(() => { img.src = src(); });

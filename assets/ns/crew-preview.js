@@ -32,7 +32,7 @@ function art(coin) {
 }
 
 function by(kind, name, what) {
-  return `<footer class="by"><div class="ava"><img alt="" src="/nightshift/assets/ns/portraits/${kind}.png"></div><b>${name}</b><span>${what}</span></footer>`;
+  return `<footer class="by"><div class="ava"><img alt="" src="/assets/ns/portraits/${kind}.png"></div><b>${name}</b><span>${what}</span></footer>`;
 }
 
 function tiles(coin) {
@@ -45,7 +45,7 @@ function tiles(coin) {
     <div class="pm"><span>${ICON.reply}24</span><span>${ICON.rt}61</span><span>${ICON.like}208</span><span>${ICON.views}6.4K</span></div></div></div></div>${by('chatter', 'Chatter', 'post on X')}</article>
   <article class="tile t-video"><div class="stage"><div class="swap"><div class="video" style="--c:#F9A51C"><div class="frame"><span class="vl">Daily video · $${T}</span><div class="vart">${a}</div><div class="cc" data-sub="${T}">${N} on the night shift</div><span class="dur">0:15</span><div class="prog"><i></i></div></div></div></div></div>${by('reel', 'Reel', 'daily video')}</article>
   <article class="tile t-trend"><div class="stage"><div class="swap"><div class="trend"><small>Trending on X</small><b>#nightshift</b> ${ICON.trend}<div class="tm"><span class="up">+64%</span> in the last hour · angle for $${T}: <em>late-night posters</em></div></div></div></div>${by('scout', 'Scout', 'trend')}</article>
-  <article class="tile t-site"><div class="stage"><div class="swap"><div class="site" style="--c:#F9A51C"><div class="browser"><div class="chrome"><i></i><i></i><i></i><span>prismgeomancer.github.io/nightshift/${slug}</span></div>
+  <article class="tile t-site"><div class="stage"><div class="swap"><div class="site" style="--c:#F9A51C"><div class="browser"><div class="chrome"><i></i><i></i><i></i><span>nightshifter.fun/${slug}</span></div>
     <div class="pg"><div class="nv b" style="--d:.1s"><div class="lg">${a}</div>$${T}<u></u><u></u><em>Buy</em></div>
     <div class="hr"><div><h4 class="b" style="--d:.35s">${N}</h4><div class="ln b" style="--d:.55s;width:92%"></div><div class="ln b" style="--d:.65s;width:70%"></div><span class="cta b" style="--d:.85s"></span></div><div class="ha b" style="--d:.45s">${a}</div></div></div></div></div></div></div>${by('builder', 'Builder', 'coin site')}</article>
   <article class="tile t-review"><div class="stage"><div class="swap"><div class="review">
@@ -70,7 +70,7 @@ export function drawShareCard(ctx, coin, assets) {
   ctx.fillStyle = '#F5F7FF'; ctx.font = '600 30px Geist, system-ui, sans-serif'; ctx.textBaseline = 'middle';
   ctx.fillText('NIGHTSHIFT', 136, 80);
   ctx.fillStyle = '#8D97B5'; ctx.font = '400 20px GeistMono, ui-monospace, monospace'; ctx.textAlign = 'right';
-  ctx.fillText('prismgeomancer.github.io/nightshift', W - 64, 80); ctx.textAlign = 'left';
+  ctx.fillText('nightshifter.fun', W - 64, 80); ctx.textAlign = 'left';
   // coin
   const ax = 64, ay = 150, as = 200;
   ctx.save(); ctx.beginPath(); ctx.roundRect(ax, ay, as, as, 36); ctx.clip();
@@ -140,7 +140,7 @@ export function mountCrewPreview(container, { before = null } = {}) {
     dl.disabled = true;
     try {
       await Promise.all(['600 76px Geist', '500 34px Geist', '500 34px GeistMono'].map((f) => document.fonts?.load(f).catch(() => {})));
-      const [logo, ...portraits] = await Promise.all(['/nightshift/logo-white.svg', ...CREW.map(([k]) => `/nightshift/assets/ns/portraits/${k}.png`)].map((s) => loadImg(s).catch(() => null)));
+      const [logo, ...portraits] = await Promise.all(['/logo-white.svg', ...CREW.map(([k]) => `/assets/ns/portraits/${k}.png`)].map((s) => loadImg(s).catch(() => null)));
       const c = document.createElement('canvas'); c.width = 1200; c.height = 630;
       drawShareCard(c.getContext('2d'), { name: coin.name, ticker: coin.ticker || 'COIN' }, { logo, portraits, pixel: coin.pixel });
       const blob = await new Promise((ok) => c.toBlob(ok, 'image/png'));

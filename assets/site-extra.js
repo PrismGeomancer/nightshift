@@ -4,8 +4,8 @@
     'footer.fx{display:block;margin-top:auto;padding:0;border-top:0;background:var(--bg2)}' +
     'footer.fx .fx-in{max-width:1180px;margin:0 auto;padding:72px 24px 40px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px}' +
     'footer.fx .fx-logo{display:flex;align-items:center;gap:14px;font-size:26px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}' +
-    'footer.fx .fx-mark{width:48px;height:47px;flex:none;background:url(/nightshift/logo-white.svg) center/contain no-repeat}' +
-    'html[data-shift="day"] footer.fx .fx-mark{background-image:url(/nightshift/logo-black.svg)}' +
+    'footer.fx .fx-mark{width:48px;height:47px;flex:none;background:url(/logo-white.svg) center/contain no-repeat}' +
+    'html[data-shift="day"] footer.fx .fx-mark{background-image:url(/logo-black.svg)}' +
     'footer.fx .fx-brand p{margin:18px 0 24px;color:var(--mute);font-size:16px;line-height:1.55;max-width:320px}' +
     'footer.fx .fx-cta{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:500}' +
     'footer.fx h4{margin:6px 0 18px;font:500 12px GeistMono,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}' +
@@ -25,9 +25,9 @@
     var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
     f.className = 'fx';
     f.innerHTML = '<div class="fx-in">' +
-      '<div class="fx-brand"><div class="fx-logo"><span class="fx-mark"></span>nightshift</div><p>Every coin launched here gets six AI agents on the night shift.</p><a class="fx-cta" href="/nightshift/launch">Launch a coin <span>↗</span></a></div>' +
-      '<div><h4>Product</h4>' + list([['Launch a coin', '/nightshift/launch'], ['Coins', '/nightshift/coins'], ['Leaderboard', '/nightshift/leaderboard']]) + '</div>' +
-      '<div><h4>Learn</h4>' + list([['The crew', '/nightshift/crew'], ['Milestones', '/nightshift/milestones'], ['Flywheel', '/nightshift/flywheel'], ['Docs', '/nightshift/docs']]) + '</div>' +
+      '<div class="fx-brand"><div class="fx-logo"><span class="fx-mark"></span>nightshift</div><p>Every coin launched here gets six AI agents on the night shift.</p><a class="fx-cta" href="/launch">Launch a coin <span>↗</span></a></div>' +
+      '<div><h4>Product</h4>' + list([['Launch a coin', '/launch'], ['Coins', '/coins'], ['Leaderboard', '/leaderboard']]) + '</div>' +
+      '<div><h4>Learn</h4>' + list([['The crew', '/crew'], ['Milestones', '/milestones'], ['Flywheel', '/flywheel'], ['Docs', '/docs']]) + '</div>' +
       '<div><h4>Follow</h4><ul><li><a class="fx-x" href="' + xh + '" target="_blank" rel="noreferrer">' + icon + 'TWITTER</a></li></ul></div></div>' +
       '<div class="fx-bot"><span>© 2026 NIGHTSHIFT</span><span class="fxst"><i></i>ON SHIFT · 24/7</span></div>';
     return true;

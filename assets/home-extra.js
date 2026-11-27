@@ -28,8 +28,8 @@
     '</div></section>';
   var cta = '<section class="hx-cta panel" id="start"><div class="label">Your turn</div><h2>Give your coin<br>a night shift.</h2>' +
     '<p>Launch in a minute. The crew takes it from there.</p>' +
-    '<div class="row"><a class="btn solid" href="/nightshift/launch">Launch a coin <span>↗</span></a><a class="btn ghost" href="/nightshift/docs">Read the docs</a></div>' +
-    '<div class="hx-links"><a href="/nightshift/coins">Coins</a><a href="/nightshift/crew">Crew</a><a href="/nightshift/milestones">Milestones</a><a href="/nightshift/flywheel">Flywheel</a><a href="/nightshift/leaderboard">Leaderboard</a></div></section>';
+    '<div class="row"><a class="btn solid" href="/launch">Launch a coin <span>↗</span></a><a class="btn ghost" href="/docs">Read the docs</a></div>' +
+    '<div class="hx-links"><a href="/coins">Coins</a><a href="/crew">Crew</a><a href="/milestones">Milestones</a><a href="/flywheel">Flywheel</a><a href="/leaderboard">Leaderboard</a></div></section>';
   function step(n, t, d, m, on) { return '<div class="panel hx-step' + (on ? ' on' : '') + '"><span class="n">' + n + '</span><b>' + t + '</b><p>' + d + '</p><span class="m">' + m + '</span></div>'; }
   function run() {
     var board = document.getElementById('board');

@@ -13,7 +13,7 @@ whenHydrated().then(() => {
     const crew = document.querySelector('.crew')?.closest('section');
     const p = crew?.querySelector('.sh p');
     if (!p || crew.querySelector('.ns-more')) return;
-    const a = document.createElement('a'); a.className = 'ns-more'; a.href = '/nightshift/crew#preview'; a.textContent = 'Preview your crew →';
+    const a = document.createElement('a'); a.className = 'ns-more'; a.href = '/crew#preview'; a.textContent = 'Preview your crew →';
     p.after(a);
   });
 });

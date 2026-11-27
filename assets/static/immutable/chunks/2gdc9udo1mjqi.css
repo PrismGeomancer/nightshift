@@ -6,7 +6,7 @@ html.embed .hero,html.embed .hero.band{height:100vh!important;min-height:0!impor
 html.embed .hero canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero .copy h1{font-size:clamp(44px,5.6vw,84px)}
 
-.brand>span:first-child{width:34px;height:33px;flex:none;background:url(/nightshift/logo-white.svg) center/contain no-repeat}.brand>span:first-child svg{display:none}html[data-shift="day"] .brand>span:first-child{background-image:url(/nightshift/logo-black.svg)}
+.brand>span:first-child{width:34px;height:33px;flex:none;background:url(/logo-white.svg) center/contain no-repeat}.brand>span:first-child svg{display:none}html[data-shift="day"] .brand>span:first-child{background-image:url(/logo-black.svg)}
 .brand{text-transform:uppercase;letter-spacing:.04em;font-size:20px;font-weight:700}
 .xlink{width:auto;height:40px;padding:0 16px;border-radius:999px;gap:8px;grid-auto-flow:column;align-items:center}
 .xlink::after{content:"TWITTER";font:500 12px GeistMono,monospace;letter-spacing:.14em}

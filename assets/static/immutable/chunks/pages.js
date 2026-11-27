@@ -15,7 +15,7 @@
     $("p-name").textContent = name.value || "Coin name";
     var t = tick.value.toUpperCase().replace(/[^A-Z0-9]/g, "");
     $("p-tick").textContent = "$" + (t || "TICKER") + " · paired with $SHIFT";
-    $("p-page").textContent = "prismgeomancer.github.io/nightshift/" + (t.toLowerCase() || "ticker");
+    $("p-page").textContent = "nightshifter.fun/" + (t.toLowerCase() || "ticker");
     [["name", name], ["tick", tick], ["desc", desc]].forEach(function (p) {
       var c = document.querySelector('[data-count="' + p[0] + '"]');
       c.textContent = p[1].value.length + "/" + c.dataset.max;
